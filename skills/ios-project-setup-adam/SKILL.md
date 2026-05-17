@@ -15,7 +15,7 @@ If they don't know the simulator ID yet, use the placeholder `YOUR_SIMULATOR_ID`
 
 ## Step 2 — Write CLAUDE.md
 
-Write the following to `CLAUDE.md` in the current working directory (replace `<AppName>` with the actual app name the user gives you):
+Copy `templates/CLAUDE.md` from this plugin into `CLAUDE.md` in the current working directory. If not accessible, use the content below as fallback:
 
 ```markdown
 # Agent guide for Swift and SwiftUI
