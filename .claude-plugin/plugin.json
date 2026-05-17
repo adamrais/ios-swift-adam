@@ -1,0 +1,10 @@
+{
+  "name": "ios-swift-adam",
+  "description": "Adam's iOS/Swift Claude Code setup: Swift 6.2 + SwiftUI rules, build check hook, Stop hook reminder, CLAUDE.md reviewer agent, and architecture doc skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adam Rais",
+    "email": "adamrais14@gmail.com"
+  },
+  "repository": "https://github.com/adamrais/ios-swift-adam"
+}
